@@ -43,6 +43,12 @@ https://sg.vt.student.fdnd.nl/html/headings.html
 ## Eerste moment dat post het deed.
 ![image](https://user-images.githubusercontent.com/112855849/229599769-736e5cad-6243-418d-a7aa-ee69a554a308.png)
 
+## Hulp van Koop en Suus
+![IMG-9878](https://user-images.githubusercontent.com/112855849/229762571-2b96edf6-fa8b-4db7-9950-2f755d9557d1.jpg)
+![IMG-9903](https://user-images.githubusercontent.com/112855849/229762581-f79c9809-a570-41b6-907a-b4b9fe6f3f1f.jpg)
+
+
+
 # Integreren
 Ik heb de site gepubliceerd met cyclic.sh.
 
