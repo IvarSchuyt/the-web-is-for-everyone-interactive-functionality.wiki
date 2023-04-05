@@ -1,5 +1,5 @@
 # Analyseren
-Ik zit weer bij de zelfde opdrachtgever als vorige sprints: Visual Thinking. We kregen de eerste dag uitleg over de drie user-stories die we konden gaan maken. Ik koos voor precies dezelfde die ik voorheen had gemaakt, dus ik gebruik veel van dezelfde ontwerpbeslissingen en ook de oude debriefing.
+Bij de start van deze sprint kreeg ik de keuze uit twee user-stories. Mijn [user-story](https://github.com/fdnd-agency/visual-thinking/issues/8) voor deze sprint is: "Als docent wil ik een reactie kunnen schrijven op een werkvorm zodat ik zelf kan aangeven wat ik de toegevoegde waarde vind van een werkvorm".
 
 # Ontwerpen
 
