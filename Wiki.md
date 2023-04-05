@@ -1,5 +1,6 @@
 # Analyseren
 Bij de start van deze sprint kreeg ik de keuze uit twee user-stories. Mijn [user-story](https://github.com/fdnd-agency/visual-thinking/issues/8) voor deze sprint is: "Als docent wil ik een reactie kunnen schrijven op een werkvorm zodat ik zelf kan aangeven wat ik de toegevoegde waarde vind van een werkvorm".
+In de vorige sprint heb ik al met de API van Visual Thinking gewerkt, dus daar hoefde ik me niet veel meer in te verdiepen. Waar ik wel veel naar heb gekeken om te kijken hoe het werkt is het POST-gedeelte van de API. 
 
 # Ontwerpen
 
