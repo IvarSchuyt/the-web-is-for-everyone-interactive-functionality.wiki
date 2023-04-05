@@ -5,8 +5,9 @@ Ik zit weer bij de zelfde opdrachtgever als vorige sprints: Visual Thinking. We 
 
 
 ## Schetsen progressive enhancement
-![IMG_9919](https://user-images.githubusercontent.com/112855849/227917685-4cdfaa77-0e97-4017-b9f4-603a0c213e25.jpg)
 ![IMG_9918](https://user-images.githubusercontent.com/112855849/227917696-c9260ea5-39dc-4c9b-b0aa-36b3b50286b7.jpg)
+![IMG_9919](https://user-images.githubusercontent.com/112855849/227917685-4cdfaa77-0e97-4017-b9f4-603a0c213e25.jpg)
+
 
 
 
