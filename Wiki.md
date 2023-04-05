@@ -38,7 +38,8 @@ Ik heb ongeveer een week geworsteld met het maken van een javascript-interactie.
 ![IMG-9878](https://user-images.githubusercontent.com/112855849/229762571-2b96edf6-fa8b-4db7-9950-2f755d9557d1.jpg)
 
 ### Dynamic links met API
-![IMG-9903](https://user-images.githubusercontent.com/112855849/229762581-f79c9809-a570-41b6-907a-b4b9fe6f3f1f.jpg)
+Toen ik bij Suus om hulp vroeg bij de postfunctie wees ze mij erop dat ik geen werkende detailpages had. Ze had me geholpen om mijn index.js op orde te krijgen zodat ik met behulp van de Visual Thinking-API veranderende links kon maken zodat je vanuit het overzicht bij de juiste detailpage komt.
+[IMG-9903](https://user-images.githubusercontent.com/112855849/229762581-f79c9809-a570-41b6-907a-b4b9fe6f3f1f.jpg)
 
 
 
