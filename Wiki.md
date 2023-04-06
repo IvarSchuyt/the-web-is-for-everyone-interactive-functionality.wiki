@@ -10,6 +10,11 @@ In de vorige sprint heb ik al met de API van Visual Thinking gewerkt, dus daar h
 ![IMG_9919](https://user-images.githubusercontent.com/112855849/227917685-4cdfaa77-0e97-4017-b9f4-603a0c213e25.jpg)
 
 
+## Code/designreviews
+![IMG-9932](https://user-images.githubusercontent.com/112855849/230350179-b19469be-4804-4d9c-8a57-2f51470d4450.JPG)
+![e8a52522-1b37-43f6-97ca-8b77d83015d1](https://user-images.githubusercontent.com/112855849/230350186-5247e780-aace-4bfd-9a7c-5545f4b1f2bb.JPG)
+
+
 
 
 # Bouwen
