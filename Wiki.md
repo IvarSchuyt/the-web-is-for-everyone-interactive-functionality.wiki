@@ -54,10 +54,26 @@ Toen ik bij Suus om hulp vroeg bij de postfunctie wees ze mij erop dat ik geen w
 Ik heb de site gepubliceerd met cyclic.sh.
 
 # Testen
-(Lighthouse)
+## Lighthouse en accessibility
 ![image](https://user-images.githubusercontent.com/112855849/225868321-e4be96fa-caa7-4b4c-8b4c-aca62dbffe18.png)
 
 Naast de lighthouse-test heb ik ook gecheckt of de pagina navigeerbaar is met de tab-knop. Dat is het 100%.
 
-Issues
-Responsive
+## Testen met bijzondere devices
+Tijdens een van de code/designreviews gingen we onze sites testen met bijzondere devices. Ik had getest met een Microsoft Surface. Het eerste wat ik merkte is dat de site niet responsive was, dit had ik later gefixt door middel van media queries:
+```css
+@media only screen and (max-width: 1330px) {
+  .layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  .layout {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+```
+Wat ik ook realiseerde is dat mijn hele homepagina vol met images stond. Dit was geen probleem voor mijn laptop op schoolwifi, maar voor een ouder device op een langzamer netwerk zorgt dit al snel voor problemen. Na de test drong het belang voor placeholders, alts en titels boven de werkvormer extra goed tot me door.
+
+![IMG_9928 (1)](https://user-images.githubusercontent.com/112855849/230619105-ff5767d4-bac4-430e-bbc1-654260cfae86.jpg)
