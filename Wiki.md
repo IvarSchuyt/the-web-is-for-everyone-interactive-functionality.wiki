@@ -18,6 +18,8 @@ In de vorige sprint heb ik al met de API van Visual Thinking gewerkt, dus daar h
 
 
 # Bouwen
+Ik liep tijdens het bouwen aan tegen een probleem aan met wat tekst. De titels boven de werkvormen liepen door en paste soms niet goed in beeld. Nadat ik Justus hoorde praten over een CSS-functie om tekst perfect op elementen te passen ging ik op internet zoeken. Uiteindelijk kwam ik uit op dit artikel. Ik denk niet dat dit hetzelfde is waar hij het over had, maar het werkte prima.
+
 [s://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text)
 
 ```css
