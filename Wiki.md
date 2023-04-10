@@ -37,6 +37,7 @@ Ik liep tijdens het bouwen aan tegen een probleem aan met wat tekst. De titels b
 ![image](https://user-images.githubusercontent.com/112855849/225748482-aa3da899-c289-4f1f-bbf9-57443b3d2a72.png)
 
 ## Eerste moment dat post het deed.
+Ik heb lang geworsteld met de post-functie. Na dagenlang proberen en kijken hoe anderen het deden lukte het me. Mijn grootste houvast tijdens het maken van de post was de wiki van Marco: https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen#post.
 ![image](https://user-images.githubusercontent.com/112855849/229599769-736e5cad-6243-418d-a7aa-ee69a554a308.png)
 
 ## Hulp van Koop en Suus
